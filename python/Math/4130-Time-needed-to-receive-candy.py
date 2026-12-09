@@ -7,6 +7,7 @@
 # is less than 3 meaning some unused spots will be left for bob then we can give those spots to bob as well and move him up 
 # and the moment bob reaches the front we maintain this tick pointer which we multiply by 5 and return
 
+
 class Solution:
     def candyDistribution(self, numAdults: int, numChildren: int) -> int:
         bob_pos = numChildren+1
