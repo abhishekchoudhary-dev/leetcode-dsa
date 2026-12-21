@@ -11,7 +11,7 @@
 # strictly increasing is the highest.
 
 from ast import List
-
+import math
 
 class Solution:
     def primeSubOperation(self, nums: List[int]) -> bool:
